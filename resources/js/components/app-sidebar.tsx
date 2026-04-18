@@ -16,6 +16,13 @@ import { type NavItem } from '@/types';
 import { Link } from '@inertiajs/react';
 import { BookOpen, Folder, LayoutGrid } from 'lucide-react';
 import AppLogo from './app-logo';
+import {index as products} from '@/routes/products';
+// import { index, create, show, edit, store, update, destroy } from '@/routes/products';
+
+// Examples:
+//create()        // → { url: "/products/create", method: "get" }
+//show({ id: 1 }) // → { url: "/products/1", method: "get" }
+//edit({ id: 1 }) // → { url: "/products/1/edit", method: "get" }
 
 const mainNavItems: NavItem[] = [
     {
@@ -26,6 +33,11 @@ const mainNavItems: NavItem[] = [
     {
         title: 'Students',
         href: students(),
+        icon: LayoutGrid,
+    },
+    {
+        title: 'Products',
+        href: products(),
         icon: LayoutGrid,
     },
 ];

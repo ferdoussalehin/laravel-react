@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\ProductController;
 use App\Http\Controllers\StudentsController;
 use Illuminate\Support\Facades\Route;
 use Inertia\Inertia;
@@ -17,6 +18,7 @@ Route::middleware(['auth', 'verified'])->group(function () {
     //     Route::get('/students', 'index')->name('students');
     // });
     Route::get('students', [StudentsController::class, 'index'])->name('students');
+    Route::resource('products', ProductController::class);
 });
 
 /*
